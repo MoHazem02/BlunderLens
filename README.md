@@ -1,6 +1,11 @@
 # BlunderLens
 
 BlunderLens is a local, dark-themed chess game reviewer built with Python, Streamlit, `python-chess`, Pandas, and Stockfish. Upload a `.pgn` file (including multi-game files), analyze a game move-by-move with Stockfish, review a summary of your mistakes, and inspect every inaccuracy, mistake, and blunder visually on an interactive chessboard.
+<img width="1206" height="678" alt="image" src="https://github.com/user-attachments/assets/b7a62d76-72e2-41af-a151-bdd92fa7b89c" />
+
+<img width="1100" height="321" alt="image" src="https://github.com/user-attachments/assets/a7f51c41-4942-459a-8ae7-95fa0af0e0d4" />
+
+<img width="1701" height="870" alt="image" src="https://github.com/user-attachments/assets/e58451d7-f21b-4931-95f9-0ccb2b8f5d31" />
 
 ---
 
